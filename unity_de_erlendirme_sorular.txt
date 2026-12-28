@@ -1,0 +1,68 @@
+================================================================================
+UNITY DEĞERLENDİRME SORULARI
+================================================================================
+
+1. Bir Rigidbody bileşenine sahip nesnenin hareketini FixedUpdate içinde doğrudan transform.position değiştirerek güncellemek, fizik motoru açısından ne tür bir soruna yol açar?
+A) Fizik çözücüsünün ihlali ve penetrasyon
+B) OnCollisionStay olayının tamamen kapanması
+C) Time.fixedDeltaTime değerinin sıfırlanması
+D) Nesnenin Kinematic moda geçmesi
+
+2. Bir nesnenin OnTriggerEnter olayının tetiklenebilmesi için iki Collider bileşeninden en az birinde hangi yapılandırma zorunludur?
+A) Convex seçeneğinin kapalı olması
+B) Is Trigger seçeneğinin aktif olması
+C) Static işaretinin bulunması
+D) Physics Material atanmış olması
+
+3. Bir Coroutine içinde yield return null; ifadesi kullanıldığında yürütme hangi noktada ve ne zaman devam eder?
+A) Aynı karede LateUpdate sonrasında
+B) Bir sonraki FixedUpdate başında
+C) Bir sonraki Update öncesinde
+D) Sahne yeniden yüklendikten sonra
+
+4. Sıkça oluşturulan ve yok edilen mermi nesneleri için Instantiate ve Destroy yerine Object Pooling kullanmanın temel kazanımı nedir?
+A) GPU draw call sayısını sıfıra indirmek
+B) GC kaynaklı takılmaların azalması
+C) Rigidbody ihtiyacını ortadan kaldırmak
+D) Shader derleme süresini kısaltmak
+
+5. Sahnedeki bir MonoBehaviour devre dışı bırakıldığında (enabled = false), aşağıdaki yaşam döngüsü metotlarından hangisi çağrılmaya devam eder?
+A) Update
+B) FixedUpdate
+C) OnApplicationPause
+D) OnTriggerStay
+
+6. ScriptableObject varlıklarının sahne nesnelerine kıyasla veri paylaşımında öne çıkan özelliği nedir?
+A) Her karede otomatik ağ senkronizasyonu yapması
+B) Sahne yüklemesinden bağımsız veri saklama
+C) Doğrudan MeshRenderer olmadan çizim yapabilmesi
+D) Garbage Collector'a hiç uğramadan new ile kopyalanması
+
+7. Bir Canvas içinde yalnızca tek bir metnin her karede değişmesi durumunda, UI yeniden oluşturma (rebuild) maliyetini sınırlamak için en doğru yaklaşım nedir?
+A) Pixel Perfect seçeneğini kapatmak
+B) Dinamik metni ayrı bir alt Canvas içine almak
+C) GraphicRaycaster bileşenini silmek
+D) Canvas Scaler modunu Constant Pixel Size yapmak
+
+8. Addressables sisteminde bir grubun güncelleme modunu Can Change Post Release olarak ayarlamak ne sağlar?
+A) Sadece Editor içinde asset yüklemeyi
+B) Yayın sonrası katalog ve içerik yaması
+C) Tüm bundle'ları RAM'de kalıcı kilitlemeyi
+D) C# script'lerini sunucudan hot-reload etmeyi
+
+9. Bir Animator kontrolöründe geçiş süresini sıfırlayıp hedef duruma anında atlamak yerine CrossFade kullanmanın avantajı nedir?
+A) İki animasyon arasında ağırlıklı karışım
+B) Kemik (bone) hiyerarşisini otomatik budama
+C) Root Motion'ı devre dışı bırakma
+D) Frame rate bağımsızlığını kaldırma
+
+10. IL2CPP arka ucu ile derlenen bir projede, çalışma zamanında dinamik System.Reflection.Emit kullanımının başarısız olmasının temel nedeni nedir?
+A) C# generics desteğinin bulunmaması
+B) AOT derlemede yeni tip üretilememesi
+C) Managed heap boyutunun sabit olması
+D) Unsafe blokların yasaklanması
+
+
+CEVAP ANAHTARI
+--------------------------------------------------------------------------------
+1: A | 2: B | 3: C | 4: B | 5: C | 6: B | 7: B | 8: B | 9: A | 10: B
